@@ -14,12 +14,12 @@ ETLS = {
         "range_start": 16,
         "procedures": [
             "dbo.sp_Ins_matriz",
-            "dbo.sp_Ins_bussola",
-            "dbo.sp_ins_bussola_semanal",
             "dbo.SP_Ins_Resultado_Consolidado",
             "dbo.sp_ins_rel1",
             "dbo.sp_ins_rel2",
             "dbo.sp_ins_rel3",
+            "dbo.sp_Ins_bussola",
+            "dbo.sp_ins_bussola_semanal",
             "dbo.Sp_Ins_ReincidenciaDeGrupos",
             "dbo.sp_Ins_IGD_Novo",
             "dbo.sp_ins_indice_evolucao",
@@ -33,16 +33,16 @@ ETLS = {
     },
 
     "PD45": {
-        "range_start": 29
+        "range_start": 47
         ,"procedures": [
             "dbo.sp_Ins_matriz",
             "dbo.SPR_Voucher_Quantidade",
-            "dbo.sp_ins_bussola",
-            "dbo.sp_Ins_bussola_semanal",
             "dbo.SP_Ins_Resultado_Consolidado",
             "dbo.sp_ins_rel1",
             "dbo.sp_ins_rel2",
             "dbo.sp_ins_rel3",
+            "dbo.sp_ins_bussola",
+            "dbo.sp_Ins_bussola_semanal",
             "dbo.Sp_Ins_ReincidenciaDeGrupos",
             "dbo.sp_Ins_IGD_Novo",
             "dbo.sp_ins_indice_evolucao",
