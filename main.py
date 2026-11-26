@@ -7,7 +7,7 @@ import os
 import sys
 from dotenv import load_dotenv
 
-load_dotenv(r"C:\Users\e.gustavo.santos.GRUPO_A&C\Documents\GitHub\etls_robbyson_aec\.env")
+load_dotenv(r"C:\GitHub\etls_robbyson_aec\.env")
 
 ETLS = {
     "PD15": {
@@ -56,7 +56,7 @@ ETLS = {
     },
 
     "PDVAR": {
-        "range_start": 65
+        "range_start": 54
     },
 
     "ND15": {
@@ -191,9 +191,9 @@ def executar_etl(tipo_etl):
             # AEC REPORTS
             run_specific_range_performance(
                 config["range_start"],
-                0,
-                [901, 34], # indicadores para consultar no postgre
-                [901, 34], # indicadores para consultar e deletar no sql
+                49,
+                [192], # indicadores para consultar no postgre
+                [192], # indicadores para consultar e deletar no sql
                 os.getenv("LOCAL_HOST"),
                 os.getenv("LOCAL_PORT"),
                 os.getenv("POSTGRES_DATABASE"),
@@ -219,9 +219,9 @@ def executar_etl(tipo_etl):
             # SANTANDER
             run_specific_range_performance(
                 config["range_start"],
-                0,
-                [901, -5], # indicadores para consultar no postgre (-5)
-                [901, 34], # indicadores para consultar e deletar no sql (34)
+                49,
+                [192], # indicadores para consultar no postgre (-5)
+                [192], # indicadores para consultar e deletar no sql (34)
                 os.getenv("HOST_RETORNO_SANTANDER"),
                 os.getenv("PORTA_RETORNO_SANTANDER"),
                 os.getenv("POSTGRES_DATABASE"),

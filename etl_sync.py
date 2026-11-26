@@ -13,7 +13,7 @@ from postgre import create_connection
 from dotenv import load_dotenv
 import os
 
-load_dotenv(r"C:\Users\e.gustavo.santos.GRUPO_A&C\Documents\GitHub\etls_robbyson_aec\.env")
+load_dotenv(r"C:\GitHub\etls_robbyson_aec\.env")
 
 def normalize(rows):
 
